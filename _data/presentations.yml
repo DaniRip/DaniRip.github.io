@@ -1,4 +1,10 @@
 conference:
+  - title: "Generative Inverse Optimization: Learning Which Constraints Exist from Rated Clinical Decisions"
+    authors: "D. A. Ripsman and K. Ghobadi"
+    event: "AAAI-27 Bridge Program: Combining AI and OR/MS for Better, Trustworthy Decision Making"
+    location: "Montréal, QC"
+    date: "February 2027 (accepted)"
+
   - title: "The Impact of AI Scribe Usage on Primary Care Workload"
     authors: "D. A. Ripsman, R. Chiplunkar and K. Ghobadi"
     event: "INFORMS Annual Meeting"
