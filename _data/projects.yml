@@ -121,19 +121,34 @@
 - title: "Learning Clinical Models from Archives"
   category: "future"
   description: "Hospitals hold years of treatment plans, schedules and menus, many with expert ratings attached. I will scale generative inverse optimization to these archives, starting with open radiation therapy data from the PortPy library, so that the model behind expert decisions can be learned, read and corrected by clinicians, and I will establish when a learned model can be trusted for a new patient.<br>AI and OR are governed by the same mathematical principles, so the reverse direction matters too: the same tools could make learned AI systems explainable, and help them run more efficiently."
+  gallery:
+    - type: image
+      url: "/assets/Agenda_ClinicalArchives.png"
 
 - title: "Solvers that Learn from Search"
   category: "future"
   description: "Large healthcare models are solved again and again, while classical solvers follow the same fixed rules every time. Search can find far shorter paths than any fixed rule, and learned policies can follow them. I will extend learned pivots and warm starts to the mixed-integer and decomposition methods that healthcare models depend on, measure the gains in run time as well as iterations, and release them in open-source solvers such as HiGHS, so clinics without commercial licenses benefit too."
+  gallery:
+    - type: image
+      url: "/assets/Agenda_SolversFromSearch.png"
 
 - title: "New Formulations for Direct Aperture Optimization"
   category: "future"
   description: "Direct aperture optimization designs the exact shapes a treatment machine delivers, but it is hard to solve while also limiting how many apertures a plan uses, a limit that both the machines and plan quality demand. Building on joint work with Isaac Rudich (Polytechnique Montr\u00e9al), I am developing a network-based formulation built around shortest paths, with constraint-and-column generation and heuristics that rule out shapes the machine cannot deliver. I am also pursuing a new branch-and-bound approach.<br>Once these solve the basic cases quickly, the next step is adding the robust and CVaR dose constraints that clinics need."
+  gallery:
+    - type: image
+      url: "/assets/Agenda_DAOFormulations.png"
 
 - title: "Bridging AI Progress and Clinical Trust"
   category: "future"
   description: "AI models are improving faster than clinicians can learn to trust them. I will work to close that gap through transparency and explainability, and by measuring where AI improves care operations and where it gets in the way. I plan to build these models directly from electronic health record data, so they reflect real clinical workflows and can be evaluated where clinicians use them."
+  gallery:
+    - type: image
+      url: "/assets/Agenda_AITrust.png"
 
 - title: "Novel Mixed-Modality Imaging Techniques"
   category: "future"
   description: "With the current advent of AI and advanced OR techniques, I believe humanity is about to become a lot more transparent. I am interested in studying less invasive, more informative imaging protocols that we have the technology for now, not decades from now. Please reach out if you would like to collaborate or to know more!"
+  gallery:
+    - type: image
+      url: "/assets/Agenda_MixedModalityImaging.png"
