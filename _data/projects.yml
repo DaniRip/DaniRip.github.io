@@ -54,6 +54,14 @@
   gallery:
     - type: image
       url: "https://github.com/DaniRip/RT_Sampling_Pipeline/blob/master/sampleOutputs/GUIloaded2.png?raw=true"
+    - type: image
+      url: "https://github.com/DaniRip/RT_Sampling_Pipeline/blob/master/sampleOutputs/prostateFull.png?raw=true"
+    - type: image
+      url: "https://github.com/DaniRip/RT_Sampling_Pipeline/blob/master/sampleOutputs/Integer10.png?raw=true"
+    - type: image
+      url: "https://github.com/DaniRip/RT_Sampling_Pipeline/blob/master/sampleOutputs/BBmax10.png?raw=true"
+    - type: image
+      url: "https://github.com/DaniRip/RT_Sampling_Pipeline/blob/master/sampleOutputs/Layered10.png?raw=true"
 
 - title: "Light Pareto Robust Optimization"
   category: "completed"
