@@ -131,6 +131,11 @@ permalink: /projects/
 
         document.getElementById(categoryName).style.display = "block";
         event.currentTarget.className += " active";
+
+        // Keep the open tab in the URL (e.g. /projects/#completed), so a refresh
+        // or a shared link reopens it. replaceState adds no history entries.
+        var url = location.pathname + location.search + (categoryName === "active" ? "" : "#" + categoryName);
+        try { history.replaceState(null, "", url); } catch (e) {}
         
         // Refresh arrow states when tab opens
         updateArrows(categoryName);
