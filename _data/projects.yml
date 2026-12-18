@@ -7,7 +7,7 @@
 
 - title: "Learning to Pivot (SimplexRL)"
   category: "active"
-  description: "The simplex method's speed depends on which pivot it takes at each step, and classical rules choose by fixed local formulas. In this project, led by Felix Parker with Emmett Springer and Kimia Ghobadi, we model pivot selection as a sequential decision problem, use exact search to find the shortest routes, and train policies to follow them.<br>An early learned policy already ties steepest edge on a 40 x 40 test problem. A companion paper on learned warm starts, with me as co-first author, is <a href='https://arxiv.org/abs/2610.20892' target='_blank'>on arXiv</a> and under review at ICLR 2027. See the pivot timeline in action in my <a href='/talks/walking-the-corners/' target='_blank'>Walking the Corners</a> lecture."
+  description: "The simplex method's speed depends on which pivot it takes at each step, and classical rules choose by fixed local formulas. In this project, led by Felix Parker with Emmett Springer and Kimia Ghobadi, we model pivot selection as a sequential decision problem, use exact search to find the shortest routes, and train policies to follow them.<br>An early learned policy already ties steepest edge on a 40 x 40 test problem. A companion paper on learned warm starts, with me as co-first author, was accepted at ICLR 2027 (see Completed projects). See the pivot timeline in action in my <a href='/talks/walking-the-corners/' target='_blank'>Walking the Corners</a> lecture."
   gallery:
       - type: image
         url: "/assets/SimplexRL_timeline.jpg"
@@ -39,6 +39,13 @@
   gallery:
       - type: image
         url: "/assets/3D_RotatingPros.webp"      
+
+- title: "Learning Warm Starts for the Simplex Method"
+  category: "completed"
+  description: "A good starting point should make the simplex method faster, and learned predictions of the optimal basis do cut the number of iterations. The catch is that the iterations they remove tend to be the cheap ones, so the time saved falls well short. In this project we trained a small policy on measured solver cost, which decides for each problem how much of the predicted start to use and how to run the solver. On unseen problems, including ones four times the training size, it roughly halves solve time. Along the way we showed that iteration counts are a poor guide to time, while measured instruction counts explain almost all of it.<br>Accepted at <a href='https://openreview.net/forum?id=jxSgqtkSwM' target='_blank'>ICLR 2027</a> (<a href='https://arxiv.org/abs/2610.20892' target='_blank'>arXiv</a>), as co-first author with F. Parker, with E. Springer and K. Ghobadi."
+  gallery:
+    - type: image
+      url: "/assets/WarmStarts_CostStartOverview.png"
 
 - title: "Radiation Therapy Sampling and Solution Pipeline/Add-On"
   category: "completed"

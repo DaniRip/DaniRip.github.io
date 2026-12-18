@@ -32,9 +32,10 @@
   link: "https://doi.org/10.1016/j.eswa.2015.06.028"
 
 - title: "Learning warm starts for the simplex method from measured solver cost"
-  status: "under_review"
+  status: "conference"
   authors: "F. Parker*, D. A. Ripsman*, E. Springer, K. Ghobadi"
-  note: "Under review at the International Conference on Learning Representations (ICLR) 2027. *Co-first authors."
+  note: "<em>International Conference on Learning Representations (ICLR)</em>, 2027. *Co-first authors."
+  link: "https://openreview.net/forum?id=jxSgqtkSwM"
   arxiv: "https://arxiv.org/abs/2610.20892"
 
 - title: "Superior light Pareto robust optimization with application to radiation therapy"

@@ -5,7 +5,7 @@ permalink: /publications/
 ---
 
 {% comment %} Each entry in _data/publications.yml has a status that puts it in one of these sections {% endcomment %}
-{% assign sections = "published|Journal Articles,under_review|Under Review,working|Working Papers" | split: "," %}
+{% assign sections = "published|Journal Articles,conference|Conference Papers,under_review|Under Review,working|Working Papers" | split: "," %}
 
 {% for section in sections %}
 {% assign parts = section | split: "|" %}
