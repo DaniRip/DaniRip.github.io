@@ -38,6 +38,11 @@
   link: "https://openreview.net/forum?id=jxSgqtkSwM"
   arxiv: "https://arxiv.org/abs/2610.20892"
 
+- title: "A geometric covering model for continuous beam angle optimization in radiation therapy"
+  status: "working"
+  authors: "D. A. Ripsman, S. A. Alev, H. Mahmoudzadeh"
+  note: "To be submitted to <em>European Journal of Operational Research</em>."
+
 - title: "Superior light Pareto robust optimization with application to radiation therapy"
   status: "working"
   authors: "F. Rahimi, D. A. Ripsman, H. Abouee-Mehrizi, H. Mahmoudzadeh"
@@ -47,11 +52,6 @@
   status: "working"
   authors: "D. A. Ripsman, A. Cire, A. Diamant"
   note: "Manuscript in preparation."
-
-- title: "A geometric approach to beam angle selection in radiation therapy treatment planning"
-  status: "working"
-  authors: "D. A. Ripsman, S. A. Alev, H. Mahmoudzadeh"
-  note: "To be submitted to <em>European Journal of Operational Research</em>."
 
 - title: "Closed-form constraint generation for classes of robust polyhedral uncertainty"
   status: "working"
