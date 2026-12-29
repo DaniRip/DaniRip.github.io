@@ -4,11 +4,16 @@ layout: default
 
 <div class="profile-section">
     {% if page.image %}
-    <div>
+    <div class="profile-photo">
         <img src="{{ page.image | relative_url }}" alt="{{ site.title }}" class="profile-img">
     </div>
     {% endif %}
     <div class="intro-text">
         {{ content }}
     </div>
+    {% if page.sidebar %}
+    <div class="profile-side">
+        {{ page.sidebar | markdownify }}
+    </div>
+    {% endif %}
 </div>

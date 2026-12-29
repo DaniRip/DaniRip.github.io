@@ -2,28 +2,33 @@
 layout: home
 title: Danielle A. Ripsman
 image: /assets/profile.jpg
+# Shown under the photo (after the text on phones)
+sidebar: |
+  **Affiliations:**
+
+  - <a href="https://malonecenter.jhu.edu/" target="_blank">Malone Center for Engineering in Healthcare (MCEH)</a>
+  - <a href="https://systems.jhu.edu/" target="_blank">Center for Systems Science and Engineering (CSSE)</a>
+  - <a href="https://hbhi.jhu.edu/" target="_blank">Hopkins Business of Health Initiative (HBHI)</a>
+
+  **Selected Honors:**
+
+  - Malone Postdoctoral Fellowship, Johns Hopkins University, 2025–present
+  - NSERC Canada Graduate Scholarship – Doctoral (CGS-D), 2019–2022
+  - Engineering Excellence PhD Fellowship, University of Waterloo, 2018–2022
+  - Sandford Fleming Foundation TA Award, 2020 and 2022
 ---
 
-<div style="font-size: 1.4rem; font-weight: 700; margin: 0 0 20px 0; padding: 0 0 10px 0; border-bottom: 2px solid #eee; width: 100%;">
+<div class="intro-title">
   <a href="https://malonecenter.jhu.edu/people/danielle-ripsman/" target="_blank">Malone Postdoctoral Fellow</a> at <a href="https://www.jhu.edu" target="_blank">Johns Hopkins University</a>
 </div>
 
-My research is at the intersection of **large-scale optimization** and **healthcare engineering**. At Johns Hopkins, I work with <a href="https://systems.jhu.edu/kimia/" target="_blank">Dr. Kimia Ghobadi</a>. I earned my Ph.D. (2024) and M.A.Sc. (2018) at the <a href="https://uwaterloo.ca/">University of Waterloo</a> in <a href="https://uwaterloo.ca/management-sciences/" target="_blank">Management Sciences and Engineering</a> under <a href="https://uwaterloo.ca/management-science-engineering/profile/h6mahmou" target="_blank">Dr. Houra Mahmoudzadeh</a>. I hold a B.A.Sc. (2016) from the <a href="https://www.utoronto.ca/" target="_blank">University of Toronto (UofT)</a> in <a href="https://www.mie.utoronto.ca/" target="_blank">Industrial Engineering</a>, where I was also introduced to research in <a href="https://morlab.netlify.app/" target="_blank">morLAB</a>. I was previously a Postdoctoral Fellow at the <a href="https://www.rotman.utoronto.ca/" target="_blank">Rotman School of Management</a> at UofT, working with <a href="https://discover.research.utoronto.ca/16076-andre-augusto-cire" target="_blank">Dr. Andre Cire</a> and <a href="https://schulich.yorku.ca/faculty/adam-diamant/" target="_blank">Dr. Adam Diamant</a>.
+My research asks how **optimization** and **artificially intelligent systems** can reliably learn from, work alongside, and safely improve processes for the experts who run our **healthcare systems**.
 
-I enjoy tackling **large-scale**, **data-driven**, **societal problems**, particularly within **healthcare systems**. By leveraging a toolbox of **linear** and **mixed-integer optimization**, **inverse optimization**, and **decision diagrams**, I develop efficient heuristics and algorithms designed for **real-world** implementation. With a background in **interface design**, my goal is to translate complex theoretical solutions into accessible, actionable tools for decision-makers and the community at large.
+I build algorithms that learn from data and from clinicians' past decisions, and I study what happens once new tools reach the clinic. I have worked longest in radiation therapy, and more recently in care delivery. My toolbox includes mixed-integer, robust and inverse optimization, decision diagrams and machine learning. With a background in interface design, my goal is to translate complex theoretical solutions into accessible, actionable tools for decision-makers and the community at large.
 
-**Research agenda:** how can optimization learn from, and work alongside, the experts who run healthcare? <a href="{{ "/projects/#future" | relative_url }}">Read where my research is headed</a>.
+<p class="intro-actions"><a href="{{ "/assets/D_Ripsman_CV.pdf" | relative_url }}" class="btn" target="_blank">View CV</a> <span><strong>Research agenda:</strong> <a href="{{ "/projects/#future" | relative_url }}">Read where my research is headed</a>.</span></p>
 
-**Affiliations:**<br>
-&#8226; <a href="https://malonecenter.jhu.edu/" target="_blank">Malone Center for Engineering in Healthcare (MCEH)</a><br>
-&#8226; <a href="https://systems.jhu.edu/" target="_blank">Center for Systems Science and Engineering (CSSE)</a> <br>
-&#8226; <a href="https://hbhi.jhu.edu/" target="_blank">Hopkins Business of Health Initiative (HBHI)</a> 
-
-**Selected Honors:**<br>
-&#8226; Malone Postdoctoral Fellowship, Johns Hopkins University, 2025–present<br>
-&#8226; NSERC Canada Graduate Scholarship – Doctoral (CGS-D), 2019–2022<br>
-&#8226; Engineering Excellence PhD Fellowship, University of Waterloo, 2018–2022<br>
-&#8226; Sandford Fleming Foundation TA Award, 2020 and 2022
+At Johns Hopkins, I work with <a href="https://systems.jhu.edu/kimia/" target="_blank">Kimia Ghobadi</a>. I earned my Ph.D. (2024) and M.A.Sc. (2018) at the University of Waterloo in Management Sciences and Engineering under <a href="https://uwaterloo.ca/management-science-engineering/profile/h6mahmou" target="_blank">Houra Mahmoudzadeh</a>. I hold a B.A.Sc. (2016) from the University of Toronto (UofT) in Industrial Engineering, where I was also introduced to research in <a href="https://morlab.netlify.app/" target="_blank">morLAB</a>. I was previously a Postdoctoral Fellow at the Rotman School of Management at UofT, working with <a href="https://discover.research.utoronto.ca/16076-andre-augusto-cire" target="_blank">Andre Cire</a> and <a href="https://schulich.yorku.ca/faculty/adam-diamant/" target="_blank">Adam Diamant</a>.
 
 <!-- Whether exploring public health systems or fundamental algorithmic mathematics, I am driven by a commitment to clear communication, illustration, and teaching.  -->
 
