@@ -1185,7 +1185,9 @@ footer {
         text-align: left;
     }
 
-    .profile-side { font-size: 1rem; }  /* same size as the affiliations above it */
+    /* Heading matches "Affiliations" above it; the honors themselves are a touch smaller */
+    .profile-side { font-size: 1rem; }
+    .profile-side ul { font-size: 0.92rem; }
 
     .nav ul {
         gap: 10px;
