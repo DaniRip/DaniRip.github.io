@@ -114,7 +114,7 @@ main a:hover {
    Tighten the name with margins, never line-height: the page transition stretches one
    picture of the name between the two headers, so both boxes need the same proportions */
 .header:not(.header-compact) h1 { margin: -0.175em auto calc(10px - 0.175em) auto; }
-.header:not(.header-compact) .subtitle { margin: 0; }
+.header:not(.header-compact) .subtitle { margin: 0; text-wrap: balance; }
 .header:not(.header-compact) .social-links { margin-top: 16px; }
 
 /* Inner pages: a slim version of the same header (name left, icons right, no
@@ -254,7 +254,7 @@ h2 {
 .profile-section {
     display: grid;
     grid-template-columns: 340px 1fr; /* Increased from 280px */
-    /* Affiliations and honors sit under the photo, beside the text */
+    /* Honors sit under the photo, beside the text */
     grid-template-areas: "photo intro" "side intro";
     grid-template-rows: auto 1fr;
     gap: 24px 40px;
@@ -266,9 +266,9 @@ h2 {
 .profile-photo { grid-area: photo; }
 .intro-text { grid-area: intro; }
 .profile-side { grid-area: side; font-size: 0.92rem; }
-.profile-side p { margin: 0; }
-.profile-side ul { margin: 4px 0 16px 0; padding-left: 1.2em; }
-.profile-side a { font-weight: 500; }
+.profile-side p, .intro-affiliations p { margin: 0; }
+.profile-side ul, .intro-affiliations ul { margin: 4px 0 16px 0; padding-left: 1.2em; }
+.intro-affiliations a { font-weight: 500; }
 
 /* Current position, above the text. Smaller once it no longer fits on one line, so it
    never looks bigger than the name in the banner; balance keeps the two lines even */
@@ -1184,6 +1184,8 @@ footer {
     .profile-side {
         text-align: left;
     }
+
+    .profile-side { font-size: 1rem; }  /* same size as the affiliations above it */
 
     .nav ul {
         gap: 10px;
